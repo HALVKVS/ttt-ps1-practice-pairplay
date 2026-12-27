@@ -84,3 +84,9 @@ Detailed controls, the accumulated feature notes, validation and developer test 
 This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Special thanks to **[omarma](https://github.com/omarma)**, creator and maintainer of the [original TTT-PS1 port](https://github.com/omarma/ttt-ps1). This project would not exist without that work. The upstream project's own code is distributed under its [PolyForm Noncommercial License 1.0.0](https://github.com/omarma/ttt-ps1/blob/main/LICENSE); refer to the original repository for its notices and terms. This independent patch is not endorsed by or affiliated with omarma. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
 
 This repository contains patch scripts, tests and documentation only. No original or modified game disc, game assets, music or third-party move-list text is distributed.
+
+## License
+
+The original patch scripts, tests and documentation in this repository, including the v0.16 release, are offered under the [PolyForm Noncommercial License 1.0.0](LICENSE) to the extent that the project contributors hold rights in them. This permits noncommercial use, modification and redistribution under the license terms. It does not license any upstream port code, third-party guide, or game content, and does not change the upstream project's own license or notices.
+
+SPDX identifier: `PolyForm-Noncommercial-1.0.0`.
