@@ -70,6 +70,11 @@ The project owner reported that the final v0.16 patch worked as intended in live
 
 Detailed controls, the accumulated feature notes, validation and developer test commands are in [README.txt](README.txt).
 
+## Contributors
+
+- **HALVKVS** — project direction, feature design, feedback and live playtesting.
+- **ChatGPT (OpenAI)** — AI-assisted patch development, debugging, tests and documentation.
+
 ## Credits and distribution
 
 This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Thanks to the experimental port developers. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
