@@ -2,6 +2,8 @@
 
 **Version 0.16 — unofficial fan-made patch for the experimental TTT-PS1 1.0.0 port of Tekken Tag Tournament.**
 
+**Original port by [omarma](https://github.com/omarma):** [Tekken Tag Tournament for PS1](https://github.com/omarma/ttt-ps1). This patch builds upon the upstream project; all credit for bringing the arcade game to the original PlayStation goes to its creator.
+
 Play the arcade ladder with friends, challenge the winning team, practise with a configurable dummy, and open named command lists without leaving the fight.
 
 ## Features
@@ -18,6 +20,8 @@ Play the arcade ladder with friends, challenge the winning team, practise with a
 ## Download and install
 
 This is a version-specific patch, not a standalone game or emulator. It requires your own **generated TTT-PS1 1.0.0 BIN** (raw 2352-byte sectors, 162,880 sectors, approximately 365 MiB), or a compatible older patched BIN. It is not a patch for the original arcade or PlayStation 2 disc.
+
+If you do not yet have the generated BIN, follow the original creator's [TTT-PS1 v1.0.0 release and setup instructions](https://github.com/omarma/ttt-ps1/releases/tag/v1.0.0), using your own required game files.
 
 1. Download the release's **Source code (zip)** from [Releases](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases), or select **Code → Download ZIP** on this repository. Extract the archive.
 2. Install Python **3.10 or later** if you do not already have it. No external Python packages are required.
@@ -77,6 +81,6 @@ Detailed controls, the accumulated feature notes, validation and developer test 
 
 ## Credits and distribution
 
-This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Thanks to the experimental port developers. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
+This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Special thanks to **[omarma](https://github.com/omarma)**, creator and maintainer of the [original TTT-PS1 port](https://github.com/omarma/ttt-ps1). This project would not exist without that work. The upstream project's own code is distributed under its [PolyForm Noncommercial License 1.0.0](https://github.com/omarma/ttt-ps1/blob/main/LICENSE); refer to the original repository for its notices and terms. This independent patch is not endorsed by or affiliated with omarma. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
 
 This repository contains patch scripts, tests and documentation only. No original or modified game disc, game assets, music or third-party move-list text is distributed.
