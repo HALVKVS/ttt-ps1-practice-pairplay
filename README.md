@@ -1,2 +1,77 @@
-# ttt-ps1-practice-pairplay
-Unofficial Practice Mode and 1–4 player Arcade/Pair Play patch for the experimental TTT-PS1 port.
+# TTT-PS1 Practice + Pair Play
+
+**Version 0.16 — unofficial fan-made patch for the experimental TTT-PS1 1.0.0 port of Tekken Tag Tournament.**
+
+Play the arcade ladder with friends, challenge the winning team, practise with a configurable dummy, and open named command lists without leaving the fight.
+
+## Features
+
+- **Arcade:** One unified mode for solo play, two-player co-op, and local 1v1, 2v1, 1v2 or 2v2 matches. Players can join during character selection or active arcade matches.
+- **Pair Play:** Up to four controllers; each teammate controls their assigned fighter when that fighter is active. A solo player controls both teammates. Multitap supports three or four local players.
+- **Arcade challenges:** The winning team continues the interrupted arcade ladder, and both teams can reselect fighters when a new opponent challenges.
+- **Practice:** Dummy actions, improved recovery, and readable named move lists.
+- **Arcade command lists:** Pause during a fight and press Cross to see the active fighter's list; Left/Right changes pages, Circle returns to pause.
+- **Options:** Difficulty, rounds to win, round time (including infinite), guard damage, neutral guard, controller configurations for four pads, records and display adjustment.
+- **Memory card:** Save/load controls, settings and records, with automatic control saving.
+- **Untimed selection:** Character select no longer times out; infinite round time freezes the clock rather than triggering time-up.
+
+## Download and install
+
+This is a version-specific patch, not a standalone game or emulator. It requires your own **generated TTT-PS1 1.0.0 BIN** (raw 2352-byte sectors, 162,880 sectors, approximately 365 MiB), or a compatible older patched BIN. It is not a patch for the original arcade or PlayStation 2 disc.
+
+1. Download the release's **Source code (zip)** from [Releases](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases), or select **Code → Download ZIP** on this repository. Extract the archive.
+2. Install Python **3.10 or later** if you do not already have it. No external Python packages are required.
+3. For a fresh install on the original BIN, save the full [Kittylord arcade move-list guide on GameFAQs](https://gamefaqs.gamespot.com/arcade/562873-tekken-tag-tournament/faqs/497) as `move-list-guide.html` in the extracted patch folder. A locally saved compatible full HTML or plain-text guide can also be passed using `--guide`. The guide is **not included** in the public download. An existing compatible v0.15 BIN can be upgraded without the guide.
+4. Back up your original BIN and memory card, close your emulator, and allow several GiB of free disk space for temporary patch files.
+5. On Windows, drag the original generated BIN (or compatible earlier patched BIN) onto `Apply Arcade Command List Update.cmd`. On other platforms, use the command below.
+6. Open the newly created **TTT-PS1-Practice-v0.16.cue** in your emulator. Cold boot the game instead of loading a save state from an earlier build. Your input BIN remains unchanged.
+
+### Command line
+
+From the extracted patch folder:
+
+```sh
+python arcade_list_patch.py "path/to/TTT-PS1.bin" --guide "path/to/move-list-guide.html"
+```
+
+For an existing v0.15 BIN:
+
+```sh
+python arcade_list_patch.py "path/to/TTT-PS1-Practice-v0.15.bin"
+```
+
+Do not overwrite your input BIN. The output BIN and CUE are normally written beside the input. The patch checks the disc format and known program/overlay digests; if it rejects your build, do not force it. Use the supported original generated disc and full compatible move guide.
+
+## Multiplayer
+
+| Input from an unjoined controller | Action |
+| --- | --- |
+| Start | Join the empty opposing side if possible, otherwise the controller's preferred side |
+| Left + Start | Request the left team |
+| Right + Start | Request the right team |
+
+- Choose **Arcade** from the title menu. Players can join on the character-selection screen or during an eligible fight/round intro.
+- **1–2 players:** use the two ordinary PS1 controller ports.
+- **3–4 players:** enable a multitap on controller port 1 (slots A/B/C/D) in the emulator.
+- Joined controllers use Start to pause as usual. Each side supports at most two players.
+- A teammate who enters mid-fight takes the inactive fighter; the next tag switches control.
+- An opposing challenge returns the teams to character selection. The winning team continues the arcade ladder.
+- The native Free Play setting must be ON and Event Mode OFF (the defaults).
+
+## Saving controls
+
+Go to **Options → Controller Setup** to assign face and shoulder buttons for up to four pads. L1/R1 switches pad, Triangle resets the profile, and Circle goes back.
+
+Go to **Options → Memory Card → Card Save** to persist controls and settings. Auto Save defaults to ON for controller changes. Use an attached memory card and check the saved/loaded status; a changed disc filename can select a different per-game virtual memory card in some emulators.
+
+## Compatibility and testing
+
+The project owner reported that the final v0.16 patch worked as intended in live playtesting. The included developer tests exercise patch logic and simulated native game behavior against the supported generated disc. Physical PlayStation hardware compatibility and every alternative emulator/configuration have not been independently verified. This is still experimental; keep backups.
+
+Detailed controls, the accumulated feature notes, validation and developer test commands are in [README.txt](README.txt).
+
+## Credits and distribution
+
+This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Thanks to the experimental port developers. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
+
+This repository contains patch scripts, tests and documentation only. No original or modified game disc, game assets, music or third-party move-list text is distributed.

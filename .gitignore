@@ -1,0 +1,18 @@
+# User-provided or generated game files
+*.bin
+*.cue
+*.iso
+*.chd
+*.img
+*.pbp
+*.mcd
+*.mcr
+*.sav
+*.srm
+*.state
+*.zip
+move-list-guide.html
+move-list-guide.txt
+__pycache__/
+*.py[cod]
+runtime/
