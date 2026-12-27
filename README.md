@@ -6,6 +6,22 @@
 
 Play the arcade ladder with friends, challenge the winning team, practise with a configurable dummy, and open named command lists without leaving the fight.
 
+## Screenshots
+
+Actual in-game screenshots from v0.16, captured during playtesting.
+
+| Arcade character selection — join-in | Arcade match — left and right players |
+| :---: | :---: |
+| [![Arcade selection with join-in prompt](screenshots/arcade-character-select.webp)](screenshots/arcade-character-select.webp) | [![Two players fighting in Arcade](screenshots/arcade-gameplay.webp)](screenshots/arcade-gameplay.webp) |
+
+| Mode selection | Options menu |
+| :---: | :---: |
+| [![Arcade, Practice and Options](screenshots/mode-selection.webp)](screenshots/mode-selection.webp) | [![Match settings, controller setup, records, display and memory card](screenshots/options-menu.webp)](screenshots/options-menu.webp) |
+
+| Practice — configurable dummy | Readable named command lists |
+| :---: | :---: |
+| [![Practice pause menu and dummy action](screenshots/practice-menu.webp)](screenshots/practice-menu.webp) | [![Yoshimitsu command list with move names and input notation](screenshots/named-command-list.webp)](screenshots/named-command-list.webp) |
+
 ## Features
 
 - **Arcade:** One unified mode for solo play, two-player co-op, and local 1v1, 2v1, 1v2 or 2v2 matches. Players can join during character selection or active arcade matches.
@@ -83,7 +99,7 @@ Detailed controls, the accumulated feature notes, validation and developer test 
 
 This project is an independent, unofficial modification of the experimental TTT-PS1 port, not an official release or a recreation of the game. Tekken and its original game content belong to their respective rights holders. Special thanks to **[omarma](https://github.com/omarma)**, creator and maintainer of the [original TTT-PS1 port](https://github.com/omarma/ttt-ps1). This project would not exist without that work. The upstream project's own code is distributed under its [PolyForm Noncommercial License 1.0.0](https://github.com/omarma/ttt-ps1/blob/main/LICENSE); refer to the original repository for its notices and terms. This independent patch is not endorsed by or affiliated with omarma. The local command-list importer supports the arcade move-list guide authored by **Kittylord** on GameFAQs; the original guide is credited and linked above rather than redistributed.
 
-This repository contains patch scripts, tests and documentation only. No original or modified game disc, game assets, music or third-party move-list text is distributed.
+This repository contains patch scripts, tests and documentation, including screenshots captured during playtesting. No original or modified game disc, extracted game assets, music or third-party move-list text is distributed. The screenshots depict game content belonging to its respective rights holders and are not covered by the patch code license.
 
 ## License
 
