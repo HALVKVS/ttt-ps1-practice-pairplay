@@ -1,0 +1,6 @@
+move-list-guide.html
+*.bin
+*.cue
+*.part
+__pycache__/
+*.pyc

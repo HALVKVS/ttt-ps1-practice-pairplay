@@ -1,6 +1,19 @@
 # TTT-PS1 Practice + Pair Play
 
-**Version 0.16 — unofficial fan-made patch for the experimental TTT-PS1 1.0.0 port of Tekken Tag Tournament.**
+**Unofficial fan-made extensions for the experimental TTT-PS1 port of Tekken Tag Tournament.**
+
+## Choose your port version
+
+| Original generated BIN | Compatible patch |
+| --- | --- |
+| **TTT-PS1 1.1.0** | **[Practice + Command Lists Beta 5](v1.1.0-beta5/README.md)** — includes the new combo damage meter. [Download patch ZIP](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/raw/main/downloads/TTT-PS1-1.1.0-Practice-Command-Lists-beta5-patch-only.zip). |
+| **TTT-PS1 1.0.0** | [Practice + Pair Play v0.16](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases/tag/v0.16) — the original independent extension described below. |
+
+The two versions are not interchangeable. Upstream 1.1.0 already includes its own Pair Play and other features; Beta 5 adds Practice, command lists, the combo meter, stick-click mapping fixes and a stage-camera correction without replacing upstream Pair Play. **Apply Beta 5 only to a clean 1.1.0 BIN.**
+
+## Legacy 1.0.0 — v0.16
+
+The feature descriptions, screenshots and installation steps below are for the earlier **1.0.0** patch.
 
 **Original port by [omarma](https://github.com/omarma):** [Tekken Tag Tournament for PS1](https://github.com/omarma/ttt-ps1). This patch builds upon the upstream project; all credit for bringing the arcade game to the original PlayStation goes to its creator.
 
@@ -39,7 +52,7 @@ This is a version-specific patch, not a standalone game or emulator. It requires
 
 If you do not yet have the generated BIN, follow the original creator's [TTT-PS1 v1.0.0 release and setup instructions](https://github.com/omarma/ttt-ps1/releases/tag/v1.0.0), using your own required game files.
 
-1. Download the release's **Source code (zip)** from [Releases](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases), or select **Code → Download ZIP** on this repository. Extract the archive.
+1. Download **Source code (zip)** from the [v0.16 release](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases/tag/v0.16). Extract the archive.
 2. Install Python **3.10 or later** if you do not already have it. No external Python packages are required.
 3. For a fresh install on the original BIN, save the full [Kittylord arcade move-list guide on GameFAQs](https://gamefaqs.gamespot.com/arcade/562873-tekken-tag-tournament/faqs/497) as `move-list-guide.html` in the extracted patch folder. A locally saved compatible full HTML or plain-text guide can also be passed using `--guide`. The guide is **not included** in the public download. An existing compatible v0.15 BIN can be upgraded without the guide.
 4. Back up your original BIN and memory card, close your emulator, and allow several GiB of free disk space for temporary patch files.
@@ -103,6 +116,6 @@ This repository contains patch scripts, tests and documentation, including scree
 
 ## License
 
-The original patch scripts, tests and documentation in this repository, including the v0.16 release, are offered under the [PolyForm Noncommercial License 1.0.0](LICENSE) to the extent that the project contributors hold rights in them. This permits noncommercial use, modification and redistribution under the license terms. It does not license any upstream port code, third-party guide, or game content, and does not change the upstream project's own license or notices.
+The original patch scripts, tests and documentation in this repository, including v0.16 and 1.1.0 Beta 5, are offered under the [PolyForm Noncommercial License 1.0.0](LICENSE) to the extent that the project contributors hold rights in them. This permits noncommercial use, modification and redistribution under the license terms. It does not license any upstream port code, third-party guide, or game content, and does not change the upstream project's own license or notices.
 
 SPDX identifier: `PolyForm-Noncommercial-1.0.0`.
