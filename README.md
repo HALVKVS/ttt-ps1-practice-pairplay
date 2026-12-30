@@ -1,6 +1,19 @@
-# TTT-PS1 Practice + Pair Play
+# Tekken Tag Tournament PS1 — Practice Mode, Command Lists & Pair Play
 
-**Unofficial fan-made extensions for the experimental TTT-PS1 port of Tekken Tag Tournament.**
+**An unofficial Practice Mode mod for Tekken Tag Tournament 1 (TTT1) on the original PlayStation (PS1 / PSX).** This fan-made patch extends Omarou's experimental **TTT-PS1** port with a training mode, character move lists and a live combo damage meter. The earlier 1.0.0 patch also adds local multiplayer Pair Play and arcade challenges.
+
+## TTT-PS1 1.1.0 — Practice + Command Lists Beta 5
+
+[**Download Beta 5 (patch-only ZIP)**](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/raw/main/downloads/TTT-PS1-1.1.0-Practice-Command-Lists-beta5-patch-only.zip) · [Release notes](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases/tag/v1.1.0-beta5) · [Installation guide](v1.1.0-beta5/README.md)
+
+Beta 5 adds the following to the clean generated TTT-PS1 v1.1.0 disc:
+
+- **Practice / training mode:** choose your own fighters and both dummy characters from character selection.
+- **Training dummy settings:** Stand, Crouch, Stand Guard, Crouch Guard or CPU, with knockdown recovery, automatic life restoration and unlimited practice time.
+- **Combo damage meter:** see hit count, total sequence damage and last-hit damage in real time.
+- **In-game command lists:** browse inputs in Practice and the normal pause menu; named moves are available using a compatible locally saved move-list guide.
+- **Controller and graphics fixes:** R3/L3 tag binding and memory-card reload fixes, plus a stage-camera coordinate fix.
+- **Native multiplayer retained:** the original 1.1.0 port's Pair Play, VS Battle, Options and other modes remain available.
 
 ## Choose your port version
 
@@ -9,7 +22,11 @@
 | **TTT-PS1 1.1.0** | **[Practice + Command Lists Beta 5](v1.1.0-beta5/README.md)** — includes the new combo damage meter. [Download patch ZIP](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/raw/main/downloads/TTT-PS1-1.1.0-Practice-Command-Lists-beta5-patch-only.zip). |
 | **TTT-PS1 1.0.0** | [Practice + Pair Play v0.16](https://github.com/HALVKVS/ttt-ps1-practice-pairplay/releases/tag/v0.16) — the original independent extension described below. |
 
-The two versions are not interchangeable. Upstream 1.1.0 already includes its own Pair Play and other features; Beta 5 adds Practice, command lists, the combo meter, stick-click mapping fixes and a stage-camera correction without replacing upstream Pair Play. **Apply Beta 5 only to a clean 1.1.0 BIN.**
+**Apply Beta 5 only to a clean 1.1.0 BIN.** The two patch versions are not interchangeable. This is an unofficial add-on, not a standalone Tekken game, a PlayStation 2 patch or an official upstream release. Users need their own generated disc and required game files; the public download contains patch code and instructions only.
+
+### How do I install Practice Mode in Tekken Tag Tournament for PS1?
+
+Follow the [original port's v1.1.0 setup instructions](https://github.com/omarma/ttt-ps1/releases/tag/v1.1.0) to generate your own compatible BIN, then download Beta 5 and follow the [installation guide](v1.1.0-beta5/README.md). The patcher creates a separate BIN/CUE and leaves the original disc untouched. The optional third-party move guide is linked in the guide rather than bundled.
 
 ## Legacy 1.0.0 — v0.16
 
